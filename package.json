@@ -13,7 +13,7 @@
   "devDependencies": {
     "@types/aws-lambda": "^8.10.148",
     "@types/node": "^22.13.14",
-    "aws-lambda-ric": "^3.2.1",
+    "aws-lambda-ric": "^4.0.1",
     "typescript": "^5.8.2"
   },
   "dependencies": {
